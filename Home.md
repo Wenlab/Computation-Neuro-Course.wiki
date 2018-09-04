@@ -3,7 +3,7 @@ Welcome to the Computation-Neuro-Course wiki!
 你可以在这里找到关于课程的重要信息。
 
 ## 课程相关信息
-- [作业提交]()
+- [作业提交](https://github.com/Wenlab/Computation-Neuro-Course/wiki/%E4%BD%9C%E4%B8%9A%E6%8F%90%E4%BA%A4)
 
 
 ## GitHub 帮助
