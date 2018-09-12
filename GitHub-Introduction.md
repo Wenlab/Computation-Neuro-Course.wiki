@@ -1,3 +1,4 @@
+通过这个[链接](https://education.github.com/pack)领取GitHub给学生的福利。
 
 [20180912-Lecture](https://github.com/Wenlab/Computation-Neuro-Course/blob/Fall2018/References/github-introduction.md)
 
