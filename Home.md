@@ -3,6 +3,9 @@ Welcome to the Computation-Neuro-Course wiki!
 你可以在这里找到关于课程的重要信息。
 
 ## 课程相关信息
+- 课程课件[在这里](https://github.com/Wenlab/Computation-Neuro-Course/tree/Fall2018/Lectures)
+- 课程作业[在这里](https://github.com/Wenlab/Computation-Neuro-Course/tree/Fall2018/Homework)
+- 参考文献及其他相关文档[在这里](https://github.com/Wenlab/Computation-Neuro-Course/tree/Fall2018/References)
 - [作业提交](https://github.com/Wenlab/Computation-Neuro-Course/wiki/%E4%BD%9C%E4%B8%9A%E6%8F%90%E4%BA%A4)
 
 
