@@ -8,6 +8,9 @@ Welcome to the Computation-Neuro-Course wiki!
 - 参考文献及其他相关文档[在这里](https://github.com/Wenlab/Computation-Neuro-Course/tree/Fall2018/References)
 - [作业提交](https://github.com/Wenlab/Computation-Neuro-Course/wiki/%E4%BD%9C%E4%B8%9A%E6%8F%90%E4%BA%A4)
 
+## 有关于课程的问题或者建议？
+欢迎大家在[这里](https://github.com/Wenlab/Computation-Neuro-Course/issues)提出。（中英文皆可）
+
 
 ## GitHub 帮助
 - [Hello World](https://guides.github.com/activities/hello-world/)
