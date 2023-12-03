@@ -1,4 +1,4 @@
-- [[出处](https://www.bilibili.com/video/BV13P41187YZ/?spm_id_from=333.788&vd_source=7f7311e573a7f2a9bab48f7645a4e660)](https://www.bilibili.com/video/BV13P41187YZ/?spm_id_from=333.788&vd_source=7f7311e573a7f2a9bab48f7645a4e660)
+- [出处](https://www.bilibili.com/video/BV13P41187YZ/?spm_id_from=333.788&vd_source=7f7311e573a7f2a9bab48f7645a4e660)
 - 当生物学家还研究不清楚人的睡眠、学习、记忆、意识时，如何仿生？
   - 软件
     - 模仿微观结构（连接主义，就是现在大家常说的DL）
